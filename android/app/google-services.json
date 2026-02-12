@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102424444877",
+    "project_id": "tech-exactly-assignment-1",
+    "storage_bucket": "tech-exactly-assignment-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102424444877:android:24390800997cc73ff10e84",
+        "android_client_info": {
+          "package_name": "com.techexactlyassignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRDoBAvSyGtzR3-vh1yhpqSxxjRf74a_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
